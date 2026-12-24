@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Paragraph Selection</title>
+</head>
+<body>
+    <p>This is the first paragraph.</p>
+    <p>This is the second paragraph.</p>
+    <p>This is the third paragraph.</p>
+
+    <script>
+        let paragraphs = document.getElementsByTagName("p");
+
+        for (let i = 0; i < paragraphs.length; i++) {
+            paragraphs[i].style.color = "blue";
+            paragraphs[i].style.backgroundColor = "lightyellow";
+            paragraphs[i].style.fontSize = "22px";
+            paragraphs[i].style.textAlign = "center";
+        }
+    </script>
+</body>
+</html>
