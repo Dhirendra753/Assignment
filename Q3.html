@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Class Selection</title>
+</head>
+<body>
+    <p class="note">First note</p>
+    <p class="note">Second note</p>
+    <div class="note">Third note</div>
+
+    <script>
+        let notes = document.getElementsByClassName("note");
+
+        for (let i = 0; i < notes.length; i++) {
+            notes[i].style.color = "darkred";
+            notes[i].style.backgroundColor = "lightgray";
+            notes[i].style.padding = "10px";
+            notes[i].style.fontSize = "20px";
+        }
+    </script>
+</body>
+</html>
