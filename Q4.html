@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Query Selector</title>
+</head>
+<body>
+    <h1 id="title">My Website</h1>
+    <p>This is a paragraph.</p>
+    <div class="note">Important note</div>
+
+    <script>
+        let heading = document.querySelector("#title");
+        let para = document.querySelector("p");
+        let note = document.querySelector(".note");
+
+        heading.style.color = "blue";
+        heading.style.textAlign = "center";
+        heading.style.fontSize = "32px";
+
+        para.style.color = "green";
+        para.style.fontSize = "20px";
+        para.style.fontWeight = "bold";
+
+        note.style.backgroundColor = "lightyellow";
+        note.style.padding = "15px";
+        note.style.border = "1px solid black";
+    </script>
+</body>
+</html>
